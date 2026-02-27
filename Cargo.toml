@@ -1,0 +1,6 @@
+[package]
+name = "envguard"
+version = "0.1.0"
+edition = "2021"
+description = "Validate environment variables against a schema"
+license = "MIT"
